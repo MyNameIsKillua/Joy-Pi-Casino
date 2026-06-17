@@ -1,0 +1,18 @@
+# Joy-Pi Casino - Python dependencies
+#
+# These are hardware libraries that only run on the Raspberry Pi (Joy-Pi).
+# On a regular PC they are not installable/usable - the game engines wrap
+# their imports in try/except, so the pure-software parts (e.g. test_slot.py,
+# test_slot_5x3.py) still run on a normal machine without hardware.
+#
+# Diese Bibliotheken laufen nur auf dem Raspberry Pi (Joy-Pi). Auf einem
+# normalen PC fehlen die GPIO/SPI/I2C-Schnittstellen; die Engines fangen die
+# fehlenden Imports ab, sodass die reinen Software-Tests trotzdem laufen.
+
+RPi.GPIO          # GPIO access for buttons & buzzer
+mfrc522           # RFID reader (MFRC522)
+luma.led_matrix   # 8x8 LED matrix (MAX7219 over SPI)
+RPLCD             # 16x2 character LCD over I2C
+pygame            # Sound playback
+
+# sqlite3 is part of the Python standard library - no pip package required.
