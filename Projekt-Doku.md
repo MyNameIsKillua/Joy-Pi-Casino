@@ -59,8 +59,6 @@ On top of the hardware side, it meant designing real game logic — paylines, pa
 tables, return-to-player tuning, dealer rules — which made it a project about both
 **electronics integration** and **software design**.
 
-> 💡 *This is the author's motivation in a nutshell — feel free to replace it with your
-> own words and the original story behind the project.*
 
 ### Concept & planning
 
@@ -374,8 +372,6 @@ Dazu kam echte Spiellogik — Gewinnlinien, Auszahlungstabellen, RTP-Abstimmung,
 Dealer-Regeln — wodurch es sowohl um **Elektronik-Integration** als auch um
 **Software-Design** ging.
 
-> 💡 *Das ist die Motivation in Kurzform — ersetze sie gern durch deine eigenen Worte
-> und die ursprüngliche Geschichte hinter dem Projekt.*
 
 ### Konzept & Planung
 
